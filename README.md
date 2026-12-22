@@ -5,19 +5,19 @@
 > The [API docs](https://docs.speechify.ai/build/guides/welcome) have maintained examples for the same tasks, in cURL,
 > Python and JavaScript.
 
-| You want to | Go to |
-| --- | --- |
-| Make your first audio file | [Quickstart](https://docs.speechify.ai/build/text-to-speech-quickstart) |
-| Stream audio | [Streaming](https://docs.speechify.ai/build/guides/text-to-speech/streaming) |
-| Time captions to speech | [Speech marks](https://docs.speechify.ai/build/guides/text-to-speech/speech-marks) |
-| Control pauses and pronunciation | [SSML](https://docs.speechify.ai/build/guides/text-to-speech/ssml) |
-| Clone a voice | [Voice cloning](https://docs.speechify.ai/build/voice-cloning-quickstart) |
-| Pick a model or language | [Models](https://docs.speechify.ai/build/guides/concepts/models), [languages](https://docs.speechify.ai/build/guides/text-to-speech/language-support) |
-| Pick an audio format | [Audio formats](https://docs.speechify.ai/build/guides/concepts/audio-formats) |
-| Handle errors | [Error handling](https://docs.speechify.ai/build/guides/concepts/error-handling) |
-| Pin an API version | [API versioning](https://docs.speechify.ai/build/guides/concepts/api-versioning) |
-| Check audio for our watermark | [Detect watermark](https://docs.speechify.ai/build/api-reference/v1/audio/watermark/detect) |
-| Call any endpoint | [API reference](https://docs.speechify.ai/build/api-reference/overview) |
+| You want to                      | Go to                                                                                                                                                 |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Make your first audio file       | [Quickstart](https://docs.speechify.ai/build/text-to-speech-quickstart)                                                                               |
+| Stream audio                     | [Streaming](https://docs.speechify.ai/build/guides/text-to-speech/streaming)                                                                          |
+| Time captions to speech          | [Speech marks](https://docs.speechify.ai/build/guides/text-to-speech/speech-marks)                                                                    |
+| Control pauses and pronunciation | [SSML](https://docs.speechify.ai/build/guides/text-to-speech/ssml)                                                                                    |
+| Clone a voice                    | [Voice cloning](https://docs.speechify.ai/build/voice-cloning-quickstart)                                                                             |
+| Pick a model or language         | [Models](https://docs.speechify.ai/build/guides/concepts/models), [languages](https://docs.speechify.ai/build/guides/text-to-speech/language-support) |
+| Pick an audio format             | [Audio formats](https://docs.speechify.ai/build/guides/concepts/audio-formats)                                                                        |
+| Handle errors                    | [Error handling](https://docs.speechify.ai/build/guides/concepts/error-handling)                                                                      |
+| Pin an API version               | [API versioning](https://docs.speechify.ai/build/guides/concepts/api-versioning)                                                                      |
+| Check audio for our watermark    | [Detect watermark](https://docs.speechify.ai/build/api-reference/v1/audio/watermark/detect)                                                           |
+| Call any endpoint                | [API reference](https://docs.speechify.ai/build/api-reference/overview)                                                                               |
 
 Focused, runnable recipes for the Speechify
 [Text-to-Speech](https://docs.speechify.ai/tts) API.
