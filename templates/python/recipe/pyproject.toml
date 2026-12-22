@@ -3,6 +3,6 @@ name = "change-me-python-recipe"
 version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
-    "speechify-api>=4.0.0",
+    "requests>=2.28.0",
     "python-dotenv>=1.0.0",
 ]

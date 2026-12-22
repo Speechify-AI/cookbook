@@ -8,7 +8,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@speechify/api": "catalog:",
     "dotenv": "catalog:"
   },
   "devDependencies": {

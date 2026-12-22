@@ -1,4 +1,4 @@
-# Text-to-Speech: error handling (Bash, native REST)
+# Text-to-Speech: error handling (Bash)
 
 Handle Speechify API errors correctly with `curl` + `jq`. Self-demonstrating: it
 deliberately calls `POST /v1/audio/speech` with a bogus `voice_id` to trigger a real

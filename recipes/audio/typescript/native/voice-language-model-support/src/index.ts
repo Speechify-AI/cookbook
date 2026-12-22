@@ -1,8 +1,5 @@
 import "dotenv/config";
 
-// The "native" counterpart: GET /v1/voices over raw fetch instead of the
-// @speechify/api SDK. Answers which model + language combinations a voice supports.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

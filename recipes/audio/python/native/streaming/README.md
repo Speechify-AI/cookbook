@@ -1,8 +1,7 @@
-# Text-to-Speech: Python streaming (native REST)
+# Text-to-Speech: Python streaming
 
-The same as [`streaming`](../../sdk/streaming), but calling the REST API directly with
-`requests` instead of the `speechify-api` SDK — no SDK dependency, and you see the raw
-wire protocol.
+Stream synthesized audio to disk as it is generated, instead of waiting for the whole clip.
+Useful for long inputs and low-latency playback.
 
 ## Prerequisites
 
@@ -32,6 +31,3 @@ You'll get an `output.mp3` written chunk by chunk.
 - Unlike `/v1/audio/speech`, the response is **raw audio bytes** (HTTP chunked) — not
   base64 JSON. `requests.post(..., stream=True)` plus `iter_content(...)` lets you
   write each chunk straight to disk.
-
-> Prefer the SDK ([`streaming`](../../sdk/streaming)) for typed options and helpers.
-> Reach for raw REST when you're on a language/runtime without an SDK.

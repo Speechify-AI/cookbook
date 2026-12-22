@@ -1,4 +1,4 @@
-# Text-to-Speech: detect the watermark (TypeScript, native REST)
+# Text-to-Speech: detect the watermark (TypeScript)
 
 Speechify embeds an inaudible watermark in generated audio. This recipe synthesizes a
 short clip (its own output carries the mark), then detects that mark two ways over raw

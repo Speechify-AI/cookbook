@@ -3,9 +3,7 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the list-voices recipe: GET /v1/voices over `requests`
-# instead of the speechify-api SDK. Unlike the SDK's auto-paging iterable, the REST
-# endpoint hands you one page + a cursor and you loop it yourself.
+# The endpoint hands you one page and a cursor, and you loop it yourself.
 
 # Cap console noise on large catalogs; we still walk every page.
 MAX_PRINT = 25

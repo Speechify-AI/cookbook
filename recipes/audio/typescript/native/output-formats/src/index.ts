@@ -1,9 +1,8 @@
 import "dotenv/config";
 import fs from "node:fs";
 
-// The "native" counterpart to the output-formats recipe: same result, but calling
-// the REST API directly with fetch. `output_format` in the JSON body controls the
-// exact codec / sample rate / bitrate and takes PRECEDENCE over `audio_format`.
+// `output_format` in the JSON body controls the exact codec / sample rate / bitrate
+// and takes PRECEDENCE over `audio_format`.
 
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {

@@ -1,8 +1,7 @@
-# Text-to-Speech: voice language + model support (TypeScript, native REST)
+# Text-to-Speech: voice language + model support (TypeScript)
 
-The native counterpart to the [SDK recipe](../../sdk/voice-language-model-support) —
-`GET /v1/voices` over raw `fetch`. Answers which model + language combinations a voice
-supports, and which voices support model X in locale Y.
+Answer "which model + language combinations does a voice support, and which voices
+support model X in locale Y", so you can drive a voice or model picker off real data.
 
 ## Prerequisites
 

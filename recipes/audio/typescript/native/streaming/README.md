@@ -1,8 +1,7 @@
-# Text-to-Speech: TypeScript streaming (native REST)
+# Text-to-Speech: TypeScript streaming
 
-The same as [`streaming`](../../sdk/streaming), but calling the REST API directly with
-`fetch` instead of the `@speechify/api` SDK — no SDK dependency, and you see the raw
-wire protocol.
+Stream synthesized audio to disk as it is generated, instead of waiting for the whole clip.
+Useful for long inputs and low-latency playback.
 
 ## Prerequisites
 
@@ -32,6 +31,3 @@ You'll get an `output.mp3` written chunk by chunk.
 - Unlike `/v1/audio/speech`, the response is **raw audio bytes** (HTTP chunked) — not
   base64 JSON. Convert `res.body` (a Web `ReadableStream`) to a Node `Readable` and
   pipe it to disk with `stream/promises` `pipeline` for backpressure handling.
-
-> Prefer the SDK ([`streaming`](../../sdk/streaming)) for typed options and helpers.
-> Reach for raw REST when you're on a language/runtime without an SDK.

@@ -1,7 +1,7 @@
-# Text-to-Speech: speech marks → captions (TypeScript, native REST)
+# Text-to-Speech: speech marks → captions (TypeScript)
 
-The same as [`speech-marks`](../../sdk/speech-marks), but calling the REST API directly
-with `fetch` instead of the `@speechify/api` SDK.
+Generate an `output.mp3` plus a synced `captions.vtt` from word-level speech marks: the
+basis for caption sync and karaoke-style highlighting.
 
 ## Prerequisites
 

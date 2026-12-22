@@ -1,7 +1,7 @@
-# Text-to-Speech: Bash quickstart (native REST)
+# Text-to-Speech: Bash quickstart
 
 The same as the [TypeScript](../../../typescript/native/quickstart) and
-[Python](../../../python/native/quickstart) native quickstarts, but as a self-contained
+[Python](../../../python/native/quickstart) quickstarts, but as a self-contained
 shell script using `curl` + `jq`.
 
 ## Prerequisites
@@ -31,5 +31,5 @@ You'll get an `output.mp3` in this folder.
 - Response JSON: `audio_data` (base64), `audio_format`, `billable_characters_count`,
   `speech_marks`. `jq -r '.audio_data' | base64 -d` writes the bytes to disk.
 
-> Bash recipes are the smallest possible demonstration of the wire protocol — no
-> language runtime needed. Reach for an SDK once you're past "does this work at all?".
+> Bash recipes are the smallest possible demonstration of the wire protocol, with no
+> language runtime needed.

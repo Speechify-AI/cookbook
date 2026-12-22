@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Stream synthesized audio to a file with the Speechify TTS REST API directly (no SDK), using fetch.",
+  "description": "Stream synthesized audio to a file with the Speechify REST API.",
   "scripts": {
     "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit"

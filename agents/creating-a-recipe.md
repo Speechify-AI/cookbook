@@ -5,16 +5,15 @@ The canonical checklist for adding a new recipe. Follow it top to bottom.
 ## 1. Pick a location
 
 ```
-recipes/audio/<language>/{sdk,native}/<recipe-name>/
+recipes/audio/<language>/native/<recipe-name>/
 ```
 
 - `audio`: Text-to-Speech today; the audio platform will expand. Create a new top-level
   product only for a genuinely new Speechify product.
-- `language`: `typescript`, `python`, or `bash` (curl-only, `native` flavor).
-- `sdk` or `native`: SDK-based recipes use an official Speechify SDK; native recipes call
-  the REST API directly (`fetch`, `requests`, `curl`). Bash recipes are always `native`.
+- `language`: `typescript`, `python`, or `bash`.
+- `native`: every recipe calls the REST API directly (`fetch`, `requests`, `curl`). The
+  folder stays because docs and posts link to it.
 - `recipe-name`: kebab-case, describes the task (`streaming-to-file`, not `tts-stream-2`).
-  Do not add `-rest` / `-sdk` suffixes — the parent folder already encodes the flavor.
 
 ## 2. Copy the template
 

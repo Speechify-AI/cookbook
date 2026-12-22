@@ -1,7 +1,7 @@
-# Text-to-Speech: list models (Python, native REST)
+# Text-to-Speech: list models (Python)
 
-The native counterpart to the [SDK recipe](../../sdk/list-models) — `GET /v1/audio/models`
-over `requests`.
+Read the text-to-speech model catalog at runtime, to drive a model picker instead of
+hardcoding model ids.
 
 ## Prerequisites
 

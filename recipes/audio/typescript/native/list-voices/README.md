@@ -1,7 +1,7 @@
-# Text-to-Speech: list voices (TypeScript, native REST)
+# Text-to-Speech: list voices (TypeScript)
 
-The native counterpart to the [SDK recipe](../../sdk/list-voices) — `GET /v1/voices`
-over raw `fetch`, walking the cursor yourself.
+List the voices a key can use (Speechify's shared catalogue plus your workspace clones)
+and the models each one supports, walking the cursor page by page.
 
 ## Prerequisites
 

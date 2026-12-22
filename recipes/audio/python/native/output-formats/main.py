@@ -4,9 +4,8 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the output-formats recipe: same result, but calling
-# the REST API directly with `requests`. `output_format` in the JSON body controls
-# the exact codec / sample rate / bitrate and takes PRECEDENCE over `audio_format`.
+# `output_format` in the JSON body controls the exact codec / sample rate / bitrate
+# and takes PRECEDENCE over `audio_format`.
 
 # output_format uses the `codec_sampleRate_bitrate` shape. Telephony wants ulaw_8000
 # / pcm_16000; media wants the mp3 bitrate variants. Valid values include: pcm_16000,

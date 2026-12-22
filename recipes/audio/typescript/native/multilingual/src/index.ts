@@ -1,9 +1,6 @@
 import "dotenv/config";
 import fs from "node:fs";
 
-// The "native" counterpart to the multilingual recipe: GET /v1/voices to discover
-// a voice, then POST /v1/audio/speech — over raw fetch instead of the SDK.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

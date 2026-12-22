@@ -1,4 +1,4 @@
-# Text-to-Speech: list voices (Bash, native REST)
+# Text-to-Speech: list voices (Bash)
 
 `GET /v1/voices` as a self-contained shell script using `curl` + `jq`, walking the
 cursor yourself.

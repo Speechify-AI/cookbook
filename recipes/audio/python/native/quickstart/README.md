@@ -1,8 +1,6 @@
-# Text-to-Speech: Python quickstart (native REST)
+# Text-to-Speech: Python quickstart
 
-The same as [`quickstart`](../../sdk/quickstart), but calling the REST API directly with
-`requests` instead of the `speechify-api` SDK — no SDK dependency, and you see the raw
-wire protocol.
+Synthesize a sentence to an `output.mp3` file with one HTTP request.
 
 ## Prerequisites
 
@@ -30,6 +28,3 @@ You'll get an `output.mp3` in this folder.
 - JSON body (snake_case on the wire): `input`, `voice_id`, `audio_format`, `model`.
 - Response JSON: `audio_data` (base64), `audio_format`, `billable_characters_count`,
   `speech_marks`. Decode `audio_data` and write it to disk.
-
-> Prefer the SDK ([`quickstart`](../../sdk/quickstart)) for retries, types, and streaming
-> helpers. Reach for raw REST when you're on a language/runtime without an SDK.

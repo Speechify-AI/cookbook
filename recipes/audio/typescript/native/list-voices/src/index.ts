@@ -1,8 +1,6 @@
 import "dotenv/config";
 
-// The "native" counterpart to the list-voices recipe: GET /v1/voices over raw
-// fetch instead of the @speechify/api SDK. Unlike the SDK's auto-paging Page, the
-// REST endpoint hands you one page + a cursor and you loop it yourself.
+// The endpoint hands you one page and a cursor, and you loop it yourself.
 
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {

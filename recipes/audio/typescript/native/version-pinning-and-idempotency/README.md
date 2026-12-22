@@ -1,7 +1,8 @@
-# Text-to-Speech: version pinning & idempotency (TypeScript, native REST)
+# Text-to-Speech: version pinning & idempotency (TypeScript)
 
-The native counterpart to the [SDK recipe](../../sdk/version-pinning-and-idempotency) —
-API version pinning and idempotency as plain HTTP headers over raw `fetch`.
+Two cross-cutting API concepts in one recipe: pin the dated API version your client
+speaks, and make a side-effect POST safe to retry with an idempotency key. Both are plain
+HTTP headers.
 
 ## Prerequisites
 

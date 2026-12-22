@@ -3,9 +3,6 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the list-models recipe: GET /v1/audio/models over
-# `requests` instead of the speechify-api SDK.
-
 
 def main() -> None:
     load_dotenv()

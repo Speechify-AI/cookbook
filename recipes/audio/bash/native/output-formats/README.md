@@ -1,4 +1,4 @@
-# Text-to-Speech: output formats (Bash, native REST)
+# Text-to-Speech: output formats (Bash)
 
 The same as the [TypeScript](../../../typescript/native/output-formats) and
 [Python](../../../python/native/output-formats) native output-formats recipes, but as a

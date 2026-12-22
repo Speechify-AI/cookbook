@@ -4,8 +4,6 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the multilingual recipe: GET /v1/voices to discover
-# a voice, then POST /v1/audio/speech — with `requests` instead of the SDK.
 
 # Target locale is overridable; default is French. simba-3.0 supports
 # en, de-DE, es-ES, es-MX, fr-FR, it-IT, pt-BR — simba-3.2 is English-only

@@ -3,9 +3,6 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the error-handling recipe: handle the raw REST error
-# envelope from POST /v1/audio/speech instead of catching the SDK's ApiError.
-
 
 # Map an error CODE (not the HTTP status) to friendly, actionable guidance. Several
 # distinct outcomes share a status — 402 is balance vs spend-cap, 404 is unknown voice

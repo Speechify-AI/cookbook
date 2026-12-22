@@ -1,4 +1,4 @@
-# Text-to-Speech: voice language + model support (Bash, native REST)
+# Text-to-Speech: voice language + model support (Bash)
 
 `GET /v1/voices` as a self-contained shell script using `curl` + `jq`. Answers which
 model + language combinations a voice supports, and which voices support model X in

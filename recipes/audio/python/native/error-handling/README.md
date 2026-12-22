@@ -1,8 +1,8 @@
-# Text-to-Speech: error handling (Python, native REST)
+# Text-to-Speech: error handling (Python)
 
-The native counterpart to the [SDK recipe](../../sdk/error-handling) — handle the raw
-REST error envelope over `requests`. Self-demonstrating: it deliberately calls
-`POST /v1/audio/speech` with a bogus `voice_id` to trigger a real `404 voice_not_found`.
+Handle Speechify API errors correctly. This recipe is self-demonstrating: it deliberately
+calls `POST /v1/audio/speech` with a bogus `voice_id` to trigger a real
+`404 voice_not_found`, then handles it cleanly.
 
 ## Prerequisites
 

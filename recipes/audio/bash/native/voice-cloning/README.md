@@ -1,9 +1,9 @@
-# Text-to-Speech: voice cloning (Bash, native REST)
+# Text-to-Speech: voice cloning (Bash)
 
 Clone a voice from an audio sample, synthesize speech with the clone, then delete it, with
 **verified consent** — same lifecycle as the
 [TypeScript](../../../typescript/native/voice-cloning) and
-[Python](../../../python/native/voice-cloning) native recipes, but as a self-contained
+[Python](../../../python/native/voice-cloning) recipes, but as a self-contained
 shell script using `curl` + `jq`.
 
 ## Prerequisites

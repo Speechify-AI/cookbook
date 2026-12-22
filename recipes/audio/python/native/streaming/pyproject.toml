@@ -1,7 +1,7 @@
 [project]
 name = "audio-python-native-streaming"
 version = "0.1.0"
-description = "Stream synthesized audio to a file using the Speechify TTS REST API directly (no SDK)."
+description = "Stream synthesized audio to a file with the Speechify REST API."
 requires-python = ">=3.10"
 dependencies = [
     "requests>=2.28.0",

@@ -1,4 +1,4 @@
-# Text-to-Speech: SSML pauses, pacing & pronunciation (Bash, native REST)
+# Text-to-Speech: SSML pauses, pacing & pronunciation (Bash)
 
 Shape pauses, speaking rate, and pronunciation by passing **SSML** as the `input`, the
 same as the [TypeScript](../../../typescript/native/ssml-emotion) and

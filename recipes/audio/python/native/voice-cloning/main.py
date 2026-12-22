@@ -6,9 +6,6 @@ from datetime import datetime, timezone
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the voice-cloning recipe: same lifecycle (create →
-# use → delete), but calling the REST API directly with `requests` + multipart
-# form-data instead of the speechify-api SDK.
 
 BASE = "https://api.speechify.ai"
 # The verified-consent flow ships on this API version — pin it explicitly.
