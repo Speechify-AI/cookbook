@@ -1,8 +1,5 @@
 import "dotenv/config";
 
-// The "native" counterpart to the error-handling recipe: handle the raw REST error
-// envelope from POST /v1/audio/speech instead of catching the SDK's SpeechifyError.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

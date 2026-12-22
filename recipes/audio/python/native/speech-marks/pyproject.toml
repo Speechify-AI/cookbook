@@ -1,7 +1,7 @@
 [project]
 name = "audio-python-native-speech-marks"
 version = "0.1.0"
-description = "Word-level timestamps → WebVTT captions using the Speechify TTS REST API directly (no SDK)."
+description = "Word-level timestamps → WebVTT captions with the Speechify REST API."
 requires-python = ">=3.10"
 dependencies = [
     "requests>=2.28.0",

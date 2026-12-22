@@ -1,8 +1,8 @@
-# Text-to-Speech: Bash streaming (native REST)
+# Text-to-Speech: Bash streaming
 
 Stream synthesized audio to disk as it is generated — same as the
 [TypeScript](../../../typescript/native/streaming) and
-[Python](../../../python/native/streaming) native streaming recipes, but as a
+[Python](../../../python/native/streaming) streaming recipes, but as a
 self-contained shell script using `curl`.
 
 ## Prerequisites

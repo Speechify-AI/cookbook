@@ -26,7 +26,7 @@ Keeping the cookbook consistent as it grows.
 
 ## Verifying the API surface
 
-The Speechify API evolves. Before trusting a method name or response field, check the
-installed SDK or the live docs (`https://docs.speechify.ai/llms.txt` is a good index). If
+The Speechify API evolves. Before trusting a path or a response field, check the live
+docs (`https://docs.speechify.ai/llms.txt` is a good index). If
 reality differs from the notes in `agents/speechify-tts.md`,
 trust the API and update those files in the same change.

@@ -1,7 +1,7 @@
 [project]
 name = "audio-python-native-quickstart"
 version = "0.1.0"
-description = "Synthesize speech to an MP3 file using the Speechify REST API directly (no SDK)."
+description = "Synthesize speech to an MP3 file with the Speechify REST API."
 requires-python = ">=3.10"
 dependencies = [
     "requests>=2.28.0",

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Control the exact codec, sample rate, and bitrate via output_format using the Speechify TTS REST API directly (no SDK).",
+  "description": "Control the exact codec, sample rate, and bitrate via output_format with the Speechify REST API.",
   "scripts": {
     "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit"

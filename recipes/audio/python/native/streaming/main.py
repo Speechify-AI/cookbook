@@ -5,9 +5,6 @@ from tempfile import NamedTemporaryFile
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the streaming recipe: same result, but calling the
-# REST API directly with `requests` instead of the speechify-api SDK.
-
 
 def main() -> None:
     load_dotenv()

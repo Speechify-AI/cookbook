@@ -1,4 +1,4 @@
-# Text-to-Speech: version pinning & idempotency (Bash, native REST)
+# Text-to-Speech: version pinning & idempotency (Bash)
 
 API version pinning and idempotency as plain HTTP headers, using `curl` + `jq`.
 

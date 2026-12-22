@@ -1,10 +1,6 @@
 import "dotenv/config";
 import fs from "node:fs";
 
-// The "native" counterpart to the quickstart recipe: same result, but calling the
-// REST API directly with fetch instead of the @speechify/api SDK. Useful when you
-// can't (or don't want to) add the SDK, or to see the raw wire protocol.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

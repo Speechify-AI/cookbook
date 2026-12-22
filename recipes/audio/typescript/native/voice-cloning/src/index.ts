@@ -2,10 +2,6 @@ import "dotenv/config";
 import fs from "node:fs";
 import path from "node:path";
 
-// The "native" counterpart to the voice-cloning recipe: same lifecycle (create →
-// use → delete), but calling the REST API directly with fetch + multipart form-data
-// instead of the @speechify/api SDK.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

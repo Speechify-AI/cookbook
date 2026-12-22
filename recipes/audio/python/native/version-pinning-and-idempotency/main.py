@@ -4,8 +4,6 @@ import uuid
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart: POST /v1/voices/consent-challenges over `requests`,
-# showing API version pinning and idempotency as plain HTTP headers.
 
 URL = "https://api.speechify.ai/v1/voices/consent-challenges"
 

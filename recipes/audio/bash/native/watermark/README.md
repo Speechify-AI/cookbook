@@ -1,4 +1,4 @@
-# Text-to-Speech: detect the watermark (Bash, native REST)
+# Text-to-Speech: detect the watermark (Bash)
 
 Speechify embeds an inaudible watermark in generated audio. This self-contained script
 synthesizes a short clip (its own output carries the mark), then detects that mark two ways

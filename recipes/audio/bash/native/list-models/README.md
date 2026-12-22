@@ -1,4 +1,4 @@
-# Text-to-Speech: list models (Bash, native REST)
+# Text-to-Speech: list models (Bash)
 
 `GET /v1/audio/models` as a self-contained shell script using `curl` + `jq`.
 

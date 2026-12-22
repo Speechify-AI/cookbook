@@ -4,9 +4,6 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the speech-marks recipe: same result, but calling
-# the REST API directly with `requests` instead of the speechify-api SDK.
-
 
 def vtt_time(ms: int) -> str:
     """Format a time in milliseconds as a WebVTT timestamp: HH:MM:SS.mmm"""

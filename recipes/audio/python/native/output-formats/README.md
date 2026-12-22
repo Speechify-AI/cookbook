@@ -1,8 +1,7 @@
-# Text-to-Speech: output formats (Python, native REST)
+# Text-to-Speech: output formats (Python)
 
-The same as the [SDK output-formats recipe](../../sdk/output-formats), but calling the
-REST API directly with `requests` — control the codec, sample rate, and bitrate via the
-`output_format` body field.
+Control the exact codec, sample rate, and bitrate of synthesized audio via
+`output_format`, synthesizing the same sentence into MP3, μ-law, raw PCM, and WAV.
 
 ## Prerequisites
 

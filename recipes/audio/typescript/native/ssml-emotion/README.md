@@ -1,7 +1,6 @@
-# Text-to-Speech: SSML pauses, pacing & pronunciation (TypeScript, native REST)
+# Text-to-Speech: SSML pauses, pacing & pronunciation (TypeScript)
 
-The same as [`ssml-emotion`](../../sdk/ssml-emotion), but calling the REST API directly
-with `fetch` instead of the `@speechify/api` SDK.
+Shape pauses, speaking rate, and pronunciation by passing **SSML** as the `input`.
 
 ## Prerequisites
 

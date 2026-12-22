@@ -3,10 +3,6 @@ import { createWriteStream } from "node:fs";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 
-// The "native" counterpart to the streaming recipe: same result, but calling the
-// REST API directly with fetch instead of the @speechify/api SDK. Useful when you
-// can't (or don't want to) add the SDK, or to see the raw wire protocol.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

@@ -16,7 +16,7 @@ below for the task at hand instead of loading everything up front.
 | Adding or editing a recipe (the canonical checklist)          | [`agents/creating-a-recipe.md`](./agents/creating-a-recipe.md)   |
 | Writing a TypeScript/JavaScript recipe                        | [`agents/typescript-recipes.md`](./agents/typescript-recipes.md) |
 | Writing a Python recipe                                       | [`agents/python-recipes.md`](./agents/python-recipes.md)         |
-| Calling the Speechify TTS API or SDKs                         | [`agents/speechify-tts.md`](./agents/speechify-tts.md)           |
+| Calling the Speechify TTS API                                 | [`agents/speechify-tts.md`](./agents/speechify-tts.md)           |
 | Updating docs, the README index, or coverage tracking         | [`agents/maintenance.md`](./agents/maintenance.md)               |
 
 > **Convention:** when you add a new instruction file under `agents/`, add a row to the
@@ -38,5 +38,5 @@ below for the task at hand instead of loading everything up front.
 
 - Get an API key: <https://platform.speechify.ai/api-keys>
 - Docs: <https://docs.speechify.ai> · LLM index: <https://docs.speechify.ai/llms.txt>
-- TS SDK: `@speechify/api` · Python SDK: `speechify-api`
+- Plain HTTP only: `fetch` (TypeScript), `requests` (Python), `curl` (Bash). The SDKs are retired; never add one.
 - Package manager: **pnpm** (JS) and **uv** (Python). Node 20+.

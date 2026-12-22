@@ -1,7 +1,7 @@
 [project]
 name = "audio-python-native-voice-cloning"
 version = "0.1.0"
-description = "Clone a voice, synthesize with it, then delete it using the Speechify TTS REST API directly (no SDK)."
+description = "Clone a voice, synthesize with it, then delete it with the Speechify REST API."
 requires-python = ">=3.10"
 dependencies = [
     "requests>=2.28.0",

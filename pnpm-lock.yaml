@@ -6,9 +6,6 @@ settings:
 
 catalogs:
   default:
-    '@speechify/api':
-      specifier: 4.0.1
-      version: 4.0.1
     '@types/node':
       specifier: ^22.10.2
       version: 22.20.0
@@ -238,234 +235,6 @@ importers:
         specifier: 'catalog:'
         version: 5.9.3
 
-  recipes/audio/typescript/sdk/error-handling:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/list-models:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/list-voices:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/multilingual:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/output-formats:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/quickstart:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/speech-marks:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/ssml-emotion:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/streaming:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/version-pinning-and-idempotency:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/voice-cloning:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
-  recipes/audio/typescript/sdk/voice-language-model-support:
-    dependencies:
-      '@speechify/api':
-        specifier: 'catalog:'
-        version: 4.0.1
-      dotenv:
-        specifier: 'catalog:'
-        version: 16.6.1
-    devDependencies:
-      '@types/node':
-        specifier: 'catalog:'
-        version: 22.20.0
-      tsx:
-        specifier: 'catalog:'
-        version: 4.22.4
-      typescript:
-        specifier: 'catalog:'
-        version: 5.9.3
-
 packages:
 
   '@esbuild/aix-ppc64@0.28.1':
@@ -624,10 +393,6 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@speechify/api@4.0.1':
-    resolution: {integrity: sha512-OsfZbx4o47kIZ29OmntUj/9J2LYrlntRHfAwZ8uRLCw2gsu5zgQf46yasDgGe9fNgC5XI1+JfJwCweYVs5w+4w==}
-    engines: {node: '>=18.0.0'}
-
   '@types/node@22.20.0':
     resolution: {integrity: sha512-QWlFW2wf3nTjC13/DqRnBpR4ZO36VJH/JVBkA/vcnmbTBNQIlnObqyqZE1tUR7+Ni23Lda8R1BxMfbXRpCUx5g==}
 
@@ -742,8 +507,6 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.1':
     optional: true
-
-  '@speechify/api@4.0.1': {}
 
   '@types/node@22.20.0':
     dependencies:

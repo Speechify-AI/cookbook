@@ -3,8 +3,6 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart: GET /v1/voices over `requests` instead of the speechify-api
-# SDK. Answers which model + language combinations a voice supports.
 LOCALE = "en"
 MODEL = "simba-3.2"
 VOICE_ID = "geffen_32"

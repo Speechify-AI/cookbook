@@ -1,8 +1,5 @@
 import "dotenv/config";
 
-// The "native" counterpart: POST /v1/voices/consent-challenges over raw fetch,
-// showing API version pinning and idempotency as plain HTTP headers.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

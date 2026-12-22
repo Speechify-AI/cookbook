@@ -1,8 +1,7 @@
-# Text-to-Speech: voice language + model support (Python, native REST)
+# Text-to-Speech: voice language + model support (Python)
 
-The native counterpart to the [SDK recipe](../../sdk/voice-language-model-support) —
-`GET /v1/voices` over `requests`. Answers which model + language combinations a voice
-supports, and which voices support model X in locale Y.
+Answer "which model + language combinations does a voice support, and which voices
+support model X in locale Y", so you can drive a voice or model picker off real data.
 
 ## Prerequisites
 

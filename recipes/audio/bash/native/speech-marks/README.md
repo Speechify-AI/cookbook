@@ -1,8 +1,8 @@
-# Text-to-Speech: speech marks → captions (Bash, native REST)
+# Text-to-Speech: speech marks → captions (Bash)
 
 Generate an `output.mp3` plus a synced `captions.vtt` from word-level speech marks —
 same as the [TypeScript](../../../typescript/native/speech-marks) and
-[Python](../../../python/native/speech-marks) native recipes, but as a self-contained
+[Python](../../../python/native/speech-marks) recipes, but as a self-contained
 shell script using `curl` + `jq`.
 
 ## Prerequisites

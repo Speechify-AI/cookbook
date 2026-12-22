@@ -1,8 +1,7 @@
-# Text-to-Speech: multilingual (TypeScript, native REST)
+# Text-to-Speech: multilingual (TypeScript)
 
-The same as [`multilingual`](../../sdk/multilingual), but calling the REST API
-directly with `fetch` instead of the `@speechify/api` SDK — no SDK dependency,
-and you see the raw wire protocol.
+Synthesize non-English speech. Discovers a voice for the target locale at runtime, then
+synthesizes a French sentence to `output.mp3`.
 
 ## Prerequisites
 

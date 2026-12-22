@@ -1,8 +1,7 @@
-# Text-to-Speech: voice cloning (TypeScript, native REST)
+# Text-to-Speech: voice cloning (TypeScript)
 
-The same as [`voice-cloning`](../../sdk/voice-cloning) — clone → synthesize → delete, with
-**verified consent** — but calling the REST API directly with `fetch` + multipart
-`FormData` instead of the `@speechify/api` SDK.
+Clone a voice from an audio sample, synthesize speech with the clone, then delete it: the
+full create, use, delete lifecycle, with **verified consent**.
 
 ## Prerequisites
 

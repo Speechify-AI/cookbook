@@ -3,7 +3,7 @@
 ## Layout of a TS recipe
 
 ```
-recipes/<product>/typescript/{sdk,native}/<recipe>/
+recipes/<product>/typescript/native/<recipe>/
 ├── README.md
 ├── .env.example
 ├── package.json
@@ -20,7 +20,6 @@ recipes/<product>/typescript/{sdk,native}/<recipe>/
 ```jsonc
 {
   "dependencies": {
-    "@speechify/api": "catalog:",
     "dotenv": "catalog:",
   },
   "devDependencies": {
@@ -54,17 +53,15 @@ Each recipe extends the shared base:
 
 ## Loading the API key
 
-Use `dotenv` so the recipe works with a local `.env`, then let the SDK read the env var:
+Use `dotenv` so the recipe works with a local `.env`:
 
 ```ts
 import "dotenv/config";
-import { SpeechifyClient } from "@speechify/api";
 
-if (!process.env.SPEECHIFY_API_KEY) {
+const token = process.env.SPEECHIFY_API_KEY;
+if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (see .env.example).");
 }
-
-const client = new SpeechifyClient({ token: process.env.SPEECHIFY_API_KEY });
 ```
 
 ## Style
@@ -72,5 +69,6 @@ const client = new SpeechifyClient({ token: process.env.SPEECHIFY_API_KEY });
 - Modern ESM (`"type": "module"` is implied by NodeNext + tsx). Use top-level `import`.
 - `async/await`, no floating promises. Fail loudly with a clear message if the key is
   missing.
+- `fetch` does not throw on a 4xx or 5xx: check `res.ok` on every call.
 - Keep `index.ts` linear and readable top-to-bottom — recipes are teaching material.
 - See [`speechify-tts.md`](./speechify-tts.md) for the exact API surface.

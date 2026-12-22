@@ -1,7 +1,7 @@
 [project]
 name = "audio-python-multilingual-native"
 version = "0.1.0"
-description = "Synthesize non-English speech using the Speechify REST API directly (no SDK)."
+description = "Synthesize non-English speech with the Speechify REST API."
 requires-python = ">=3.10"
 dependencies = [
     "requests>=2.32.0",

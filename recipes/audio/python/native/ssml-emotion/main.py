@@ -4,8 +4,6 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the ssml-emotion recipe: same result, but calling the
-# REST API directly with `requests` instead of the speechify-api SDK.
 
 # SSML input must have a single <speak> root. simba-3.2 and simba-3.0 apply <break>,
 # <prosody rate> and <sub alias>. They accept <prosody pitch>, <prosody volume>,

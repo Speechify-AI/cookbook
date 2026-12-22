@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Clone a voice, synthesize with it, then delete it using the Speechify TTS REST API directly (no SDK).",
+  "description": "Clone a voice, synthesize with it, then delete it with the Speechify REST API.",
   "scripts": {
     "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit"

@@ -1,4 +1,4 @@
-# Text-to-Speech: multilingual (Bash, native REST)
+# Text-to-Speech: multilingual (Bash)
 
 The same as the [TypeScript](../../../typescript/native/multilingual) and
 [Python](../../../python/native/multilingual) native multilingual recipes, but as

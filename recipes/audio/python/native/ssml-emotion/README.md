@@ -1,7 +1,6 @@
-# Text-to-Speech: SSML pauses, pacing & pronunciation (Python, native REST)
+# Text-to-Speech: SSML pauses, pacing & pronunciation (Python)
 
-The same as [`ssml-emotion`](../../sdk/ssml-emotion), but calling the REST API directly
-with `requests` instead of the `speechify-api` SDK.
+Shape pauses, speaking rate, and pronunciation by passing **SSML** as the `input`.
 
 ## Prerequisites
 

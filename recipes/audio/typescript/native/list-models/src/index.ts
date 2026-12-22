@@ -1,8 +1,5 @@
 import "dotenv/config";
 
-// The "native" counterpart to the list-models recipe: GET /v1/audio/models over
-// raw fetch instead of the @speechify/api SDK.
-
 const token = process.env.SPEECHIFY_API_KEY;
 if (!token) {
   throw new Error("Set SPEECHIFY_API_KEY (copy .env.example to .env).");

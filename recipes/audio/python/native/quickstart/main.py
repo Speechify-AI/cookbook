@@ -4,10 +4,6 @@ import os
 import requests
 from dotenv import load_dotenv
 
-# The "native" counterpart to the quickstart recipe: same result, but calling the
-# REST API directly with `requests` instead of the speechify-api SDK. Useful when you
-# can't (or don't want to) add the SDK, or to see the raw wire protocol.
-
 
 def main() -> None:
     load_dotenv()
